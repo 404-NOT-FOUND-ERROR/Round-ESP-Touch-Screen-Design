@@ -1,0 +1,89 @@
+:root {
+  color-scheme: dark;
+  --screen-size: 360px;
+  --safe-radius: 172px;
+  --control-size: 48px;
+  --memo-limit: 8;
+  --timer-max-minutes: 60;
+  --time-ring-radius: 164px;
+  --timer-half-angle: 134;
+  --time-drag-step: 12px;
+  --arc-width: 6px;
+  --dial-title-y: 42px;
+  --dial-title-compact-y: 68px;
+  --time-readout-y: 102px;
+  --time-readout-height: 76px;
+  --time-field-width: 80px;
+  --time-colon-width: 20px;
+  --time-status-y: 178px;
+  --mode-row-y: 194px;
+  --action-row-y: 242px;
+  --mode-pill-width: 80px;
+  --main-pill-width: 104px;
+  --switch-width: 92px;
+  --space-xs: 4px;
+  --space-sm: 8px;
+  --space-md: 12px;
+  --space-lg: 16px;
+  --space-xl: 24px;
+  --pill: 999px;
+  --screen-bg: #08090b;
+  --text-strong: #f5f5f7;
+  --text-muted: #b8bac7;
+  --action-fill: #f5f5f7;
+  --action-ink: #141519;
+  --memo-accent: #baafff;
+  --timer-accent: #83c5ff;
+  --alarm-accent: #ffc487;
+  --memo-glow: #403263;
+  --timer-glow: #1d4c76;
+  --alarm-glow: #713d24;
+  --memo-edge: #7b69aa;
+  --timer-edge: #4389bf;
+  --alarm-edge: #bc7848;
+  --woodfish-accent: #efd595;
+  --woodfish-glow: #624b22;
+  --woodfish-edge: #a7823e;
+  --moss-accent: #b9d88d;
+  --moss-glow: #354e25;
+  --moss-edge: #6f8e44;
+  --teal-accent: #8cdecb;
+  --teal-glow: #1d5046;
+  --teal-edge: #418e7e;
+  --mist-accent: #a8bddb;
+  --mist-glow: #313e59;
+  --mist-edge: #5e7595;
+  --rose-accent: #f1aabb;
+  --rose-glow: #603042;
+  --rose-edge: #a45d75;
+  --plum-accent: #d9a9ed;
+  --plum-glow: #4e2a62;
+  --plum-edge: #8a549e;
+  --silver-accent: #d4d6dc;
+  --silver-glow: #40434c;
+  --silver-edge: #777d88;
+  --hairline: rgb(255 255 255 / 15%);
+  --panel-fill: rgb(20 21 26 / 72%);
+  --panel-pressed: rgb(255 255 255 / 16%);
+  --ring-track: #292d37;
+  --type-label: 14px;
+  --type-body: 15px;
+  --type-caption: 12px;
+  --type-readout: 72px;
+  --press-time: 110ms;
+  --state-time: 260ms;
+  --entry-time: 240ms;
+  --ease-arrive: cubic-bezier(.22, 1, .36, 1);
+  --font-ui: system-ui, "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+[data-theme="memo"] { --accent: var(--memo-accent); --glow: var(--memo-glow); --edge: var(--memo-edge); }
+[data-theme="timer"] { --accent: var(--timer-accent); --glow: var(--timer-glow); --edge: var(--timer-edge); }
+[data-theme="alarm"] { --accent: var(--alarm-accent); --glow: var(--alarm-glow); --edge: var(--alarm-edge); }
+[data-theme="woodfish"] { --accent: var(--woodfish-accent); --glow: var(--woodfish-glow); --edge: var(--woodfish-edge); }
+[data-theme="moss"] { --accent: var(--moss-accent); --glow: var(--moss-glow); --edge: var(--moss-edge); }
+[data-theme="teal"] { --accent: var(--teal-accent); --glow: var(--teal-glow); --edge: var(--teal-edge); }
+[data-theme="mist"] { --accent: var(--mist-accent); --glow: var(--mist-glow); --edge: var(--mist-edge); }
+[data-theme="rose"] { --accent: var(--rose-accent); --glow: var(--rose-glow); --edge: var(--rose-edge); }
+[data-theme="plum"] { --accent: var(--plum-accent); --glow: var(--plum-glow); --edge: var(--plum-edge); }
+[data-theme="silver"] { --accent: var(--silver-accent); --glow: var(--silver-glow); --edge: var(--silver-edge); }
